@@ -1,0 +1,39 @@
+<p>user-form works!</p>
+<form [formGroup]="form" (ngSubmit)="handleSubmit()">
+    <div class="form-field">
+        <label for="username">Nombre de usuario</label>
+        <input type="text" id="username" formControlName="username">
+    </div>
+    <div class="form-field">
+        <label for="email">Email: </label>
+        <input type="email" placeholder="tuEmail@gmail.com">
+    </div>
+    <div class="form-field">
+        <label for="password"></label>
+        <input type="password" id="password" formControlName="password">
+    </div>
+    <div class="form-field">
+        <label for="repassword"></label>
+        <input type="password" id="repassword" formControlName="repassword">
+    </div>
+    <div class="form-field">
+        <label for="fullName">Nombre completo</label>
+        <input type="text" id="fullName" formControlName="fulName">
+    </div>
+    <div class="form-field">
+        <label for="DNI">Documentode Identidad:</label>
+        <input type="text" id="DNI" formControlName="DNI">
+    </div>
+    <div class="form-field">
+        <label for="phoneNumber">Numero de telefono</label>
+        <input type="text" id="phoneNumber" formControlName="phoneNumber">
+    </div>
+    <div class="form-field">
+        <label for="address">Direccion</label>
+        <input type="text" id="address" formControlName="address">
+    </div>
+    <div class="form-field">
+        <label for="nationality">Ingrese nacionalidad<</label>
+        <input type="nationality" formControlName="nationality">
+    </div>
+</form>
